@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" fill="none" role="img">
+<style>
+.s{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,'SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.in{animation:in .6s ease-out both}
+.b{transform-box:fill-box;transform-origin:center;animation:w 1.4s ease-in-out infinite}
+.cur{animation:blink 1.1s steps(1) infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@keyframes w{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{from{transform:scale(1);opacity:.5}to{transform:scale(3);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path d="M.5 0V132A17.5 17.5 0 0 0 18 149.5H822A17.5 17.5 0 0 0 839.5 132V0" fill="#110E0B" stroke="#30271F"/>
+<path d="M128 0V14" stroke="#30271F" stroke-width="2"/>
+<circle cx="128" cy="14" r="3" fill="#110E0B" stroke="#8A7D70" stroke-width="1.5"/>
+<path d="M48 28.5H792" stroke="#30271F"/>
+<text class="m" x="48" y="58" font-size="12" letter-spacing="1.5" fill="#8A7D70">STACK</text><text class="s" x="156" y="58" font-size="15.5" fill="#BDB1A4">Python · Mojo · PyTorch · TypeScript · Kotlin · Docker</text><text class="m" x="48" y="86" font-size="12" letter-spacing="1.5" fill="#8A7D70">INTO</text><text class="s" x="156" y="86" font-size="15.5" fill="#BDB1A4">Speech recognition · real-time inference · fast numerical code</text>
+<text class="m" x="48" y="122" font-size="13" fill="#8A7D70"><tspan fill="#FF6B2C">$</tspan> listening<tspan class="cur" fill="#FF6B2C"> ▍</tspan></text>
+</svg>
